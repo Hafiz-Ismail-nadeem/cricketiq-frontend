@@ -37,12 +37,10 @@ function SourceSwitch({ className = "" }) {
 
 function Mark() {
   return (
-    <span
-      aria-hidden="true"
-      className="block h-7 w-7 bg-crimson"
-      style={{
-        clipPath: "polygon(0 0, 100% 0, 100% 68%, 68% 100%, 0 100%)",
-      }}
+    <img
+      src="/logo.jpg"
+      alt="CricketIQ Logo"
+      className="h-9 w-9 rounded-md border border-white/20 object-cover shadow-md"
     />
   );
 }
@@ -97,7 +95,7 @@ export default function Navbar() {
           <Link to="/" className="flex items-center gap-3">
             <Mark />
             <span className="font-display text-3xl font-black uppercase leading-none tracking-wider text-white">
-              Cricket
+              Cricket<span className="text-crimson">IQ</span>
             </span>
           </Link>
 
